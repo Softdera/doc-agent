@@ -1,0 +1,15 @@
+[
+  {
+    "vendor": "Northwind Supplies Ltd",
+    "number": "INV-1042",
+    "total": 1250.0,
+    "currency": "USD",
+    "paid": false
+  },
+  {
+    "vendor": "Bluebird Logistics",
+    "number": "BL-77",
+    "total": 980.5,
+    "currency": "EUR"
+  }
+]

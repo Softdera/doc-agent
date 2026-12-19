@@ -1,0 +1,7 @@
+{
+  "vendor": "Northwind Supplies Ltd",
+  "number": "INV-1042",
+  "total": 1250.0,
+  "currency": "USD",
+  "paid": false
+}
