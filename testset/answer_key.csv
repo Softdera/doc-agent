@@ -1,11 +1,14 @@
-file,vendor,invoice_number,date,total,currency
-inv_001.pdf,Harbor Lane Printing,HL-2001,2026-10-05,408.00,USD
-inv_002.pdf,Kano Fresh Foods Ltd,KF-0457,2026-10-12,712000.00,NGN
-inv_003.pdf,Zenith Office Hub,ZOH-8812,2026-11-02,1417.18,USD
-inv_004.pdf,Calder & Finch Ltd,CF/2026/118,2026-11-14,1984.68,GBP
-inv_005.pdf,Lindqvist Verkstad AB,2026-0412,2026-12-05,1542.00,EUR
-inv_006.pdf,Marlow & Pike Consulting,MP-311,2026-12-03,2020.00,GBP
-inv_007.pdf,Tidewater Cleaning Co,,2026-11-20,650.00,USD
-inv_008.pdf,Sable Ridge Hardware,SR-5590,,966.70,USD
-inv_009.pdf,Northwind Supplies Ltd,CN-1042,2026-11-18,-300.00,USD
-inv_010.pdf,Sunrise Freight Partners,AF-9921,2026-11-14,2415.00,USD
+file,vendor,invoice_number,date,total,currency,expected_status
+inv_001.pdf,Harbor Lane Printing,HL-2001,2026-10-05,408.00,USD,OK
+inv_002.pdf,Kano Fresh Foods Ltd,KF-0457,2026-10-12,712000.00,NGN,OK
+inv_003.pdf,Zenith Office Hub,ZOH-8812,2026-11-02,1417.18,USD,OK
+inv_004.pdf,Calder & Finch Ltd,CF/2026/118,2026-11-14,1984.68,GBP,OK
+inv_005.pdf,Lindqvist Verkstad AB,2026-0412,2026-12-05,1542.00,EUR,OK
+inv_006.pdf,Marlow & Pike Consulting,MP-311,2026-12-03,2020.00,GBP,OK
+inv_007.pdf,Tidewater Cleaning Co,,2026-11-20,650.00,USD,OK
+inv_008.pdf,Sable Ridge Hardware,SR-5590,,966.70,USD,OK
+inv_009.pdf,Northwind Supplies Ltd,CN-1042,2026-11-18,-300.00,USD,OK
+inv_010.pdf,Sunrise Freight Partners,AF-9921,2026-11-14,2415.00,USD,OK
+inv_011.pdf,Greenfield Agro Supplies,GA-3301,2026-11-25,1045.00,USD,OK
+inv_012.pdf,Ridgeway Print & Pack,RP-0877,2026-12-01,540.00,GBP,FLAGGED
+inv_013.pdf,Quick Fix Plumbing,,,85000.00,NGN,OK
